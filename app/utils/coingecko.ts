@@ -54,6 +54,10 @@ const HAUST_TOKEN_SLUGS: { [address: string]: string } = {
   "0x5a77f1443d16ee5761d310e38b62f77f726bc71c": "ethereum", // ETH
   "0x1e4a5963abfd975d8c9021ce480b42188849d41d": "tether", // USDT
   "0xea034fb02eb1808c2cc3adbc15f447b93cbe08e1": "bitcoin", // BTC
+  "0x0b1402b484b0e25de99039821c80b61b16640d87": "usd-coin", // USDC
+  "0x4b20385fbfbcaf1a834167ee890c2e2312c0f9a3": "ethereum", // WETH
+  "0x481807b2249b6b96890d47bd9cb037d0ff30da48": "tether", // USDT
+  "0xe5584e3f6ba4806c92648602b4461d1ea0ac7352": "bitcoin", // WBTC
 };
 
 // Native coin slug per chain — used to price a chain's native gas token when it is
