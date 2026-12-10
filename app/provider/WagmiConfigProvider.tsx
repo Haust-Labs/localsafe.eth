@@ -40,7 +40,7 @@ const haustMainnet = defineChain({
   },
   rpcUrls: {
     default: {
-      http: ["https://haust-network-rpc.eu-north-2.gateway.fm/"],
+      http: ["https://rpc.haust.gateway.fm/"],
     },
   },
   blockExplorers: {
